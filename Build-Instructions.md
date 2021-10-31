@@ -1,7 +1,7 @@
-You can build and test Ringgold without a paid developer account.
+You can build and test Humboldt without a paid developer account.
 
 ```bash
-git clone https://github.com/vincode-io/Ringgold.git
+git clone https://github.com/vincode-io/Humboldt.git
 ```
 
 You can locally override the Xcode settings for code signing
@@ -18,13 +18,13 @@ The directory structure is:
 aDirectory/
   SharedXcodeSettings/
     DeveloperSettings.xcconfig
-  Ringgold
-    Ringgold.xcodeproj
+  Humboldt
+    Humboldt.xcodeproj
 ```
 Example:
 
-If your Ringgold Xcode project file is at:
-`/Users/Shared/git/Ringgold/Ringgold.xcodeproj`
+If your Humboldt Xcode project file is at:
+`/Users/Shared/git/Humboldt/Humboldt.xcodeproj`
 
 Create your `DeveloperSettings.xcconfig` file at
 `/Users/Shared/git/SharedXcodeSettings/DeveloperSettings.xcconfig`
@@ -47,11 +47,11 @@ Access to [find your development team ID](Finding-Your-Development-Team-ID).
 Set `ORGANIZATION_IDENTIFIER` to a reversed domain name that you control or have made up.
 Note that `PROVISIONING_PROFILE_SPECIFIER` should not have a value associated with it.
 
-You can now open the `Ringgold.xccodeproj` in Xcode.
+You can now open the `Humboldt.xccodeproj` in Xcode.
 
 Now you should be able to build without code signing errors and without modifying
-the Ringgold Xcode project.
+the Humboldt Xcode project.
 
-If you have any problems, we will help you out in [Discussions](https://github.com/vincode-io/Ringgold/discussions).
+If you have any problems, we will help you out in [Discussions](https://github.com/vincode-io/Humboldt/discussions).
 
 _Originally written for the [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) project._
